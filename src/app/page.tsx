@@ -91,7 +91,7 @@ function TodayView({ hours, now, need, pmAvailable }: { hours: Hour[]; now: stri
             </span>
           </p>
         ) : (
-          <p style={{ fontSize: 16, marginTop: 6, maxWidth: 270 }}>{lateNoWindow ? "" : "ทั้งวันไม่มีช่วงที่ผ้าจะแห้งได้ดี"}</p>
+          <p style={{ fontSize: 16, marginTop: 6, maxWidth: 270 }}>{lateNoWindow ? "" : hero?.date === dayOf(now) && hourOf(now) >= 9 ? "ช่วงที่เหลือของวันนี้ ผ้าไม่น่าจะแห้งทัน" : "ทั้งวันไม่มีช่วงที่ผ้าจะแห้งได้ดี"}</p>
         )}
       </section>
 
