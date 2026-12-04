@@ -1,0 +1,26 @@
+{
+  "name": "taakpha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ตากผ้าได้ไหม — tells you when laundry will dry, from live weather, rain and PM2.5 forecasts. Next.js + TypeScript PWA, no backend.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-thai": "^5.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "vitest": "^3.2.4"
+  }
+}

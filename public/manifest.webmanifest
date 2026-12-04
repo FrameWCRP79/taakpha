@@ -1,0 +1,15 @@
+{
+  "name": "ตากผ้าได้ไหม",
+  "short_name": "ตากผ้าได้ไหม",
+  "description": "ดูช่วงเวลาตากผ้าที่แห้งเร็วที่สุด เตือนฝนและฝุ่น PM2.5",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF6FB",
+  "theme_color": "#EEF6FB",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
